@@ -72,23 +72,23 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "По-голямата част от работата, която върша, е reactive java."
         },
         "spring": {
-          "ico": "fab fa-envira",
+          "ico": "fa:fab fa-envira",
           "desc": "За всички microservices използваме SpringBoot."
         },
         "kubernetes": {
-          "ico": "fa fa-cubes",
+          "ico": "fa:fas fa-cubes",
           "desc": "Kubernetes, K9s, Minikube и др. използвам ежедневно."
         },
         "docker": {
-          "ico": "fa fa-database",
+          "ico": "fa:fas fa-database",
           "desc": "Docker също е част от всеки проект."
         },
         "bitbucket": {
-          "ico": "fab fa-bitbucket",
+          "ico": "fa:fab fa-bitbucket",
           "desc": "За контрол на версиите използваме BitBucket."
         }
       }
@@ -104,7 +104,7 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "Open-source имейл клиентът K-9 Mail е написан на Java и Kotlin."
         },
         "kotlin": {
@@ -112,7 +112,7 @@
           "desc": ""
         },
         "git": {
-          "ico": "fab fa-git",
+          "ico": "fa:fab fa-git",
           "desc": "Проектът беше хостван чрез git и github."
         },
         "c": {
@@ -144,15 +144,15 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "Всичко свързано с Java, включително голяма част JSF, паралелно програмиране и много други области."
         },
         "spring": {
-          "ico": "fab fa-envira",
+          "ico": "fa:fab fa-envira",
           "desc": "Spring Boot използвах в лекцията по ''Web and Data Engineering''."
         },
         "git": {
-          "ico": "fab fa-git",
+          "ico": "fa:fab fa-git",
           "desc": "Като система за контрол на версиите съм използвал git, както и лична GitLab имплементация на университета."
         },
         "haskell": {
@@ -195,11 +195,11 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "Основният език, който използвахме, беше Java."
         },
         "git": {
-          "ico": "fab fa-git",
+          "ico": "fa:fab fa-git",
           "desc": "Контролът на версиите се осъществяваше с частна имплементация на GitLab за университета."
         },
         "db": {
@@ -230,7 +230,7 @@
           "desc": "Записах избираеми курсове за JavaScript за front-end, back-end, applications и advanced."
         },
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "Записах и два допълнителни курса за Java."
         },
         "vs": {

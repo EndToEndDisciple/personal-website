@@ -5,9 +5,9 @@
     <Experience :isDark="isDark"/>
     <Projects :isDark="isDark"/>
     <Contact :isDark="isDark" />
-    <div :class="[theme,'pb-5','text-center','text-title','font-weight-bold','repo-link']">
+    <div :class="[theme,'pb-5','text-center','font-weight-bold','repo-link']">
       <a href="https://github.com/Radotornado/personal-website" target="_blank">
-        <v-icon :dark="isDark" class="mr-2 mb-1">fab fa-github</v-icon>
+        <v-icon class="mr-2 mb-1">fa:fab fa-github</v-icon>
         <span>{{$t('main.built-by-me')}}</span>
       </a>
     </div>
@@ -29,14 +29,14 @@
 }
 </style>
 <script>
-const Home = () => import("@/sections/Home.vue");
-const About = () => import("@/sections/About.vue");
-const Experience = () => import("@/sections/Experience.vue");
-const Projects = () => import("@/sections/Projects.vue");
-const Contact = () => import("@/sections/Contact.vue");
+import Home from "@/sections/Home.vue";
+import About from "@/sections/About.vue";
+import Experience from "@/sections/Experience.vue";
+import Projects from "@/sections/Projects.vue";
+import Contact from "@/sections/Contact.vue";
 
 export default {
-  name: "Main",
+  name: "MainPage",
   props: {'isDark':Boolean},
   components: {
     Home,
@@ -47,7 +47,7 @@ export default {
   },
   computed: {
     theme(){
-      return this.isDark ? ['secondary','white-text'] : '';    
+      return this.isDark ? ['bg-secondary','white-text'] : '';
     }
   }
 };

@@ -1,20 +1,22 @@
-import Vue from 'vue'
+import { createApp } from 'vue'
 import App from './App.vue'
-import vuetify from './plugins/vuetify';
-import VueRouter from 'vue-router'
-import Loading from '@/components/Loading'
+import vuetify from './plugins/vuetify'
+import { createRouter, createWebHashHistory } from 'vue-router'
+import Loading from '@/components/Loading.vue'
 import i18n from './i18n'
 
-Vue.config.productionTip = false
-
-Vue.use(VueRouter);
-
-const router = new VueRouter({
+const router = createRouter({
+  history: createWebHashHistory(import.meta.env.BASE_URL),
   scrollBehavior: function(to) {
     if(to.hash) {
-      return {selector: to.hash}
+      const main = document.querySelector('.v-main')
+      return {
+        el: to.hash,
+        // The app bar releases this layout space when scrolling down.
+        top: main ? parseFloat(getComputedStyle(main).paddingTop) : 0
+      }
     }else {
-      return {x : 0, y: 0}
+      return {left: 0, top: 0}
     }
   },
   routes: [{
@@ -24,14 +26,13 @@ const router = new VueRouter({
   }, {
     path: '/main',
     name: 'main',
-    component: () => import('@/sections/Main')
+    component: () => import('@/sections/Main.vue')
   }
 ]
 })
 
-new Vue({
-  vuetify,
-  router,
-  i18n,
-  render: h => h(App)
-}).$mount('#app')
+createApp(App)
+  .use(vuetify)
+  .use(router)
+  .use(i18n)
+  .mount('#app')

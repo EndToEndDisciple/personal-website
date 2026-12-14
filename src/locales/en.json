@@ -73,23 +73,23 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "Most of the work I do is reactive java."
         },
         "spring": {
-          "ico": "fab fa-envira",
+          "ico": "fa:fab fa-envira",
           "desc": "For every microservice we use SpringBoot."
         },
         "kubernetes": {
-          "ico": "fa fa-cubes",
+          "ico": "fa:fas fa-cubes",
           "desc": "Kubernetes, K9s, Minikube and others I use daily."
         },
         "docker": {
-          "ico": "fa fa-database",
+          "ico": "fa:fas fa-database",
           "desc": "Docker is also crucial."
         },
         "bitbucket": {
-          "ico": "fab fa-bitbucket",
+          "ico": "fa:fab fa-bitbucket",
           "desc": "For version control we use BitBucket."
         }
       }
@@ -105,7 +105,7 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "The open source E-Mail client K-9 Mail is written in Java & Kotlin."
         },
         "kotlin": {
@@ -113,7 +113,7 @@
           "desc": "The open source E-Mail client K-9 Mail is written in Java & Kotlin."
         },
         "git": {
-          "ico": "fab fa-git",
+          "ico": "fa:fab fa-git",
           "desc": "The project was hosted via git & github."
         },
         "c": {
@@ -145,15 +145,15 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "Java, inside and out: JSF, parallel programming and much more."
         },
         "spring": {
-          "ico": "fab fa-envira",
+          "ico": "fa:fab fa-envira",
           "desc": "I used Spring Boot in the ''Web and Data Engineering'' course."
         },
         "git": {
-          "ico": "fab fa-git",
+          "ico": "fa:fab fa-git",
           "desc": "Version control was handled with a private GitLab implementation for the university."
         },
         "haskell": {
@@ -200,11 +200,11 @@
       },
       "sk": {
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "Java was the main language we used."
         },
         "git": {
-          "ico": "fab fa-git",
+          "ico": "fa:fab fa-git",
           "desc": "Version control was handled with a private GitLab implementation for the university."
         },
         "db": {
@@ -235,7 +235,7 @@
           "desc": "I completed voluntary courses about JavaScript for front-end, back-end, applications and advanced."
         },
         "java": {
-          "ico": "fab fa-java",
+          "ico": "fa:fab fa-java",
           "desc": "I completed two courses for Java."
         },
         "vs": {
