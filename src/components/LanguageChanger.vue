@@ -2,10 +2,11 @@
   <div class="locale-changer">
     <v-container>
       <v-row>
-        <v-col lg="5" md="5" sm="8" cols="8">
-          <v-select v-model="$i18n.locale" :items="langs" class="mt-6" label="English" item-text="full" item-value="short" 
-                single-line item-color="black">
-          </v-select>
+        <v-col cols="8" md="5">
+          <v-select v-model="$i18n.locale" :items="langs" item-title="full" item-value="short"
+                    :list-props="{ style: { backgroundColor: '#d8d8d8' }, theme: 'light', color: 'black', density: 'default' }"
+                    :menu-props="{ location: 'top start', origin: 'top start' }"
+                    class="mt-6" variant="underlined" density="compact" />
         </v-col>
       </v-row>
     </v-container>
@@ -13,14 +14,41 @@
 </template>
 
 <style scoped>
-.theme--light.v-list {
-  background: #d8d8d8;
+.locale-changer {
+  width: 305px;
+  min-width: 109px;
+}
+
+.locale-changer :deep(.v-field) {
+  color: rgb(var(--v-theme-on-surface));
+}
+
+.locale-changer :deep(.v-field__input) {
+  padding-block: 7px;
+  line-height: 18px;
+  color: rgba(var(--v-theme-on-surface), var(--v-app-bar-content-opacity));
+}
+
+.locale-changer :deep(.v-field:not(.v-field--focused):hover .v-field__outline) {
+  --v-field-border-opacity: var(--v-app-bar-content-opacity);
+}
+
+.locale-changer :deep(.v-select__selection) {
+  line-height: 18px;
+}
+
+.locale-changer :deep(.v-field__append-inner) {
+  align-items: center;
+  padding-top: 0;
+}
+
+.locale-changer :deep(.v-field__append-inner > .v-icon) {
+  opacity: 1;
 }
 </style>
 
 <script>
 export default {
-  props:{'isDark':Boolean},
   name: 'locale-changer',
   data () {
     return {

@@ -11,11 +11,11 @@
         <v-container>
           <v-row>
             <v-col class="mb-4">
-              <div class="title blue--text font-weight-bold mb-4">{{$t('home.my-name-is')}}</div>
+              <div class="text-title-large text-blue font-weight-bold mb-4">{{$t('home.my-name-is')}}</div>
               <transition name="slide-fade">
                 <div
                   transition="fade-transition"
-                  class="text-h4 text-sm-h2 font-weight-bold mb-4"
+                  class="text-headline-large text-sm-display-large font-weight-bold mb-4"
                   v-if="showName"
                 >
                   {{$t('home.radoslav-mandev')}}
@@ -25,7 +25,7 @@
                 <h2
                   transition="fade-transition"
                   v-if="showTitle"
-                  class="text-h4 text-sm-h3 font-weight-bold mb-5 grey--text"
+                  class="text-headline-large text-sm-display-medium font-weight-bold mb-5 text-grey"
                 >
                   {{$t('home.build-and-research')}}
                   <Rotator />
@@ -35,34 +35,32 @@
                 <p
                   transition="fade-transition"
                   v-if="showBio"
-                  class="description text-body-1 font-weight-regular"
+                  class="description text-body-large font-weight-regular"
                 >
                   {{$t('home.I-am')}}
-                  <span class="font-weight-bold blue--text">{{$t('home.cs-stud')}}</span>{{$t('home.spec')}}
+                  <span class="font-weight-bold text-blue">{{$t('home.cs-stud')}}</span>{{$t('home.spec')}}
                   <b>{{$t('home.web-dev')}}</b> {{$t('home.and')}}
                   <b>{{$t('home.cybersec')}}</b>{{$t('home.special')}}.
                 </p>
               </transition>
               <transition name="slide-fade">
                 <v-btn
-                  class="mt-2 pa-6 rounded-r-0"
+                  class="mt-2 pa-6 rounded-e-0"
                   v-if="showBio"
-                  primary
-                  dark
+                  theme="dark"
                   color="blue"
                   target="_blank"
                   :href="mailTo"
                 >
-                  <v-icon class="mr-5">fa-envelope</v-icon>{{$t('home.get-in-touch')}}
+                  <v-icon class="mr-5" size="24">fa:fas fa-envelope</v-icon>{{$t('home.get-in-touch')}}
                 </v-btn>
               </transition>
               <transition name="slide-fade">
                 <v-btn
-                  class="mt-2 pt-6 pb-6 pl-0 pr-0 rounded-l-0"
+                  class="mt-2 pt-6 pb-6 pl-0 pr-0 rounded-s-0"
                   v-if="showBio"
                   style="font-size:1em"
-                  primary
-                  dark
+                  theme="dark"
                   color="blue"
                   target="_blank"
                   href="https://keys.openpgp.org/vks/v1/by-fingerprint/26095BB3F98CE19B104117C03F6225CF9F1B5979"
@@ -74,10 +72,10 @@
           </v-row>
         </v-container>
       </v-col>
-      <v-col cols="1" align="right" justify="bottom" align-self="end"></v-col>
+      <v-col cols="1" class="text-right align-self-end"></v-col>
     </v-row>
-    <div class="down-arrow" @click="$vuetify.goTo('#about', scrollOptions)">
-      <v-icon :dark="isDark" href="#about" size="50px">fa-chevron-down</v-icon>
+    <div class="down-arrow" @click="goTo('#about', scrollOptions)">
+      <v-icon size="50">fa:fas fa-chevron-down</v-icon>
     </div>
   </v-container>
 </template>
@@ -117,11 +115,15 @@
 </style>
 
 <script>
-const Rotator = () => import("@/components/Rotator.vue");
+import { useGoTo } from "vuetify";
+import Rotator from "@/components/Rotator.vue";
 
 export default {
   name: "Home",
   props: ['isDark'],
+  setup() {
+    return { goTo: useGoTo() };
+  },
   data: () => ({
     showName: false,
     showTitle: false,

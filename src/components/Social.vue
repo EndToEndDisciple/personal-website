@@ -7,7 +7,7 @@
       target="_blank"
       :href="item.link"
     >
-      <v-icon :dark="isDark" :title="item.name" class="social-icon" size="30">{{item.icon}}</v-icon>
+      <v-icon :icon="item.icon" :title="item.name" class="social-icon" size="30" />
     </a>
   </div>
 </template>
@@ -26,6 +26,7 @@
 }
 
 .social-icon-container {
+  color: inherit;
   animation: animate 1s linear forwards;
   opacity: 0;
   text-decoration: none;
@@ -55,27 +56,27 @@ export default {
       icons: [ 
         {
           name: "LinkedIn",
-          icon: "fab fa-linkedin",
+          icon: "fa:fab fa-linkedin",
           link: "https://www.linkedin.com/in/radoslav-mandev"
         },
         {
           name: "Github",
-          icon: "fab fa-github",
+          icon: "fa:fab fa-github",
           link: "https://github.com/Radotornado"
         },
         {
           name: "Instagram",
-          icon: "fab fa-instagram",
+          icon: "fa:fab fa-instagram",
           link: "https://www.instagram.com/radoslav.mandev/"
         },
         {
           name: "Goodreads",
-          icon: "fab fa-goodreads-g",
+          icon: "fa:fab fa-goodreads-g",
           link: "https://www.goodreads.com/user/show/132864977-radoslav-mandev"
         },
         {
           name: "Local Guide",
-          icon: "fab fa-google",
+          icon: "fa:fab fa-google",
           link: "https://www.google.com/maps/contrib/106864606957923008552"
         }
       ]
